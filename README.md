@@ -1,6 +1,6 @@
 # ENG OSAMA - Educational Civil Engineering Telegram Bot
 
-**ENG OSAMA v0.7** is a free, non-commercial educational Telegram bot for civil engineering students in Iraq. The project supports **Arabic and English**, and its source code is being prepared for an open-source sponsorship application.
+**ENG OSAMA v0.7** is a free, non-commercial educational Telegram bot for civil engineering students in Iraq. The project supports **Arabic and English** and its source code is licensed under the **MIT License**.
 
 **Telegram:** [@ENG_OSAMA_IQ_BOT](https://t.me/ENG_OSAMA_IQ_BOT)
 
@@ -46,7 +46,7 @@ Tests require dependencies from `requirements.txt` and `requirements_conversion.
 
 ## GitHub, sponsorship and license
 
-This package does **not** contain a final `LICENSE` file because the author has not selected an open-source license yet. A draft MIT license is in [docs/LICENSE_MIT_DRAFT.txt](docs/LICENSE_MIT_DRAFT.txt) for review. **Before making the repository public and applying for open-source-only sponsorship, the author should choose an OSI-approved license and add it as `LICENSE`.** A public repository with no license is not automatically open source.
+**License: MIT.** The full OSI-approved license is in the repository root at [LICENSE](LICENSE), with copyright attributed to Osama (ENG OSAMA). Open-source status applies to this project's original software and documentation, **not** to third-party textbooks, lectures, or students' files. The GitHub repository can be shared with hosting sponsors after the owner changes its visibility to **Public**.
 
 - [GitHub upload instructions](docs/GITHUB_UPLOAD.md)
 - [Ubuntu VPS deployment](docs/UBUNTU_VPS.md)
