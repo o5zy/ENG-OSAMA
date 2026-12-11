@@ -1,0 +1,22 @@
+# Sample systemd service: edit every REPLACE_LINUX_USER before using.
+# Copy to /etc/systemd/system/eng-osama.service as root.
+# Do not put the Telegram token in this public service template.
+[Unit]
+Description=ENG OSAMA civil engineering educational Telegram bot
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=REPLACE_LINUX_USER
+WorkingDirectory=/home/REPLACE_LINUX_USER/ENG_OSAMA
+EnvironmentFile=/home/REPLACE_LINUX_USER/.config/eng-osama.env
+ExecStart=/home/REPLACE_LINUX_USER/ENG_OSAMA/.venv/bin/python /home/REPLACE_LINUX_USER/ENG_OSAMA/bot.py
+Restart=always
+RestartSec=10
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
