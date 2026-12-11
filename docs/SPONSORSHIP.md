@@ -17,7 +17,7 @@ The bot currently uses Telegram **long polling** and thus does not require a pub
 
 ## Source code and licensing
 
-A public source repository and OSI-approved license are commonly required for open-source sponsorship programs. A draft MIT license accompanies this release for the project author's review; no final license has been issued by this package. Public release is an explicit choice of the project owner.
+The source code has been released under the OSI-approved **MIT License**, recorded in the root [`LICENSE`](../LICENSE) file (copyright 2026 Osama / ENG OSAMA). Repository: https://github.com/o5zy/ENG-OSAMA . The owner has approved public release; GitHub repository visibility must be verified as Public before an open-source sponsorship application is submitted. The MIT license covers the project's code and original documentation, not third-party educational materials.
 
 ## Data protection
 
