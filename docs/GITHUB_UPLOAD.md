@@ -18,10 +18,10 @@
 
 ## For the open-source hosting application
 
-1. Decide on an OSI-approved license. The project includes `docs/LICENSE_MIT_DRAFT.txt` for review; it is not yet active. If you approve MIT, copy its final text into a new root file named `LICENSE` and replace the copyright placeholder appropriately.
+1. The owner approved the OSI-approved **MIT License**. Its complete final text is in the repository root file [`LICENSE`](../LICENSE). Do not use the old draft license file.
 2. Consider copyright permissions for educational material shared through the bot. Source code licensing is separate from third-party textbooks, lecture notes, student uploads, and media.
 3. After you are satisfied with the secrets audit and license, change repository visibility to **Public** under GitHub repository Settings > General > Danger Zone (the interface labels can change).
-4. Use the public link, usually `https://github.com/YOUR_USERNAME/ENG-OSAMA`, when applying to isHosting or Simafri.
+4. Once GitHub visibly shows the repository as **Public**, use https://github.com/o5zy/ENG-OSAMA when applying to isHosting or Simafri.
 
 ## Why a repository does not run the bot
 
